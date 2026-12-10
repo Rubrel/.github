@@ -1,43 +1,43 @@
-# Code de conduite
+# Code of conduct
 
-Rubrel adopte le [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/fr/version/2/1/code_of_conduct/). Le texte officiel fait foi ; ce document en résume l'essentiel et précise comment signaler un problème dans ce projet.
+Rubrel adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/). The official text prevails; this document summarises it and explains how to report a problem in this project.
 
-## Notre engagement
+## Our pledge
 
-En tant que membres, contributeurs et responsables, nous nous engageons à faire de la participation à notre communauté une expérience sans harcèlement pour tout le monde, quels que soient l'âge, la taille, le handicap visible ou invisible, l'origine ethnique, les caractéristiques sexuelles, l'identité et l'expression de genre, le niveau d'expérience, l'éducation, le statut socio-économique, la nationalité, l'apparence, la race, la caste, la couleur, la religion ou l'orientation sexuelle.
+As members, contributors and leaders, we pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
-## Comportements attendus
+## Expected behavior
 
-- Faire preuve d'empathie et de bienveillance envers les autres.
-- Respecter les opinions, points de vue et expériences différents.
-- Donner et accepter avec élégance des critiques constructives.
-- Assumer ses erreurs, s'en excuser auprès des personnes concernées et en tirer des leçons.
-- Privilégier ce qui est le mieux pour la communauté dans son ensemble.
+- Demonstrating empathy and kindness toward other people.
+- Being respectful of differing opinions, viewpoints and experiences.
+- Giving and gracefully accepting constructive feedback.
+- Accepting responsibility, apologizing to those affected by our mistakes, and learning from the experience.
+- Focusing on what is best for the overall community.
 
-## Comportements inacceptables
+## Unacceptable behavior
 
-- Le langage ou les images à caractère sexuel, ainsi que les avances sexuelles de toute nature.
-- Le trolling, les commentaires insultants ou désobligeants, les attaques personnelles ou politiques.
-- Le harcèlement, en public ou en privé.
-- La publication d'informations privées d'autrui, comme une adresse physique ou électronique, sans permission explicite.
-- Toute autre conduite raisonnablement considérée comme inappropriée dans un cadre professionnel.
+- Sexualized language or imagery, and sexual attention or advances of any kind.
+- Trolling, insulting or derogatory comments, and personal or political attacks.
+- Public or private harassment.
+- Publishing others' private information, such as a physical or email address, without their explicit permission.
+- Other conduct which could reasonably be considered inappropriate in a professional setting.
 
-## Responsabilités et application
+## Responsibilities and enforcement
 
-Les mainteneurs du projet précisent et font respecter ces règles. Ils peuvent retirer ou modifier les commentaires, commits, code, pages de wiki, issues et autres contributions qui ne les respectent pas, et en expliquer la raison.
+Project maintainers clarify and enforce these standards. They may remove, edit or reject comments, commits, code, wiki edits, issues and other contributions that do not follow them, and explain the reason.
 
-Ce code de conduite s'applique dans tous les espaces du projet, et lorsqu'une personne représente officiellement le projet dans un espace public.
+This code of conduct applies within all project spaces, and when an individual officially represents the project in public spaces.
 
-## Signaler un problème
+## Reporting a problem
 
-En attendant une adresse de contact dédiée, les signalements passent par un avis de sécurité privé, seul canal confidentiel qu'offre GitHub : onglet **Security**, puis **Report a vulnerability** sur le dépôt concerné. Précisez qu'il s'agit d'un signalement au titre du code de conduite.
+Until a dedicated contact address exists, reports go through a private security advisory, the only confidential channel GitHub offers: the **Security** tab, then **Report a vulnerability** on the affected repository. State that it is a code of conduct report.
 
-Tous les signalements sont examinés rapidement et équitablement. Les mainteneurs respectent la vie privée et la sécurité de la personne qui signale.
+All reports are reviewed promptly and fairly. Maintainers respect the privacy and security of the reporter.
 
-## Mesures
+## Enforcement measures
 
-Selon la gravité, les mainteneurs appliquent les mesures prévues par le Contributor Covenant 2.1 : correction, avertissement, exclusion temporaire, exclusion définitive.
+Depending on severity, maintainers apply the measures set out in the Contributor Covenant 2.1: correction, warning, temporary ban, permanent ban.
 
 ## Attribution
 
-Ce code de conduite est adapté du [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, disponible sur <https://www.contributor-covenant.org/fr/version/2/1/code_of_conduct/>.
+This code of conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, available at <https://www.contributor-covenant.org/version/2/1/code_of_conduct/>.
