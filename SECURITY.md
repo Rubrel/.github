@@ -1,17 +1,17 @@
-# Politique de sécurité
+# Security policy
 
-## Signaler une vulnérabilité
+## Reporting a vulnerability
 
-Ne signalez **pas** une vulnérabilité dans une issue, une discussion ou une pull request publique.
+Do **not** report a vulnerability in a public issue, discussion or pull request.
 
-Utilisez le signalement privé de vulnérabilités de GitHub :
+Use GitHub's private vulnerability reporting:
 
-1. Ouvrez le dépôt concerné (par exemple [Rubrel/rubrel](https://github.com/Rubrel/rubrel)).
-2. Onglet **Security**, puis **Report a vulnerability**.
-3. Décrivez le problème, les versions ou commits concernés et, si possible, les étapes pour le reproduire.
+1. Open the affected repository (for example [Rubrel/rubrel](https://github.com/Rubrel/rubrel)).
+2. Go to the **Security** tab, then **Report a vulnerability**.
+3. Describe the problem, the affected versions or commits and, if possible, the steps to reproduce it.
 
-Le signalement n'est visible que des mainteneurs. Nous en accusons réception, l'analysons et vous tenons informé dans l'avis de sécurité privé jusqu'à la publication d'un correctif.
+Only the maintainers can see the report. We acknowledge it, analyse it and keep you informed in the private security advisory until a fix is published.
 
-## Versions concernées
+## Supported versions
 
-Rubrel est en conception et n'a pas encore de version publiée. Les signalements portent sur la branche principale.
+Rubrel is in design and has no published release yet. Reports apply to the main branch.
