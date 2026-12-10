@@ -1,27 +1,26 @@
-# Contribuer à Rubrel
+# Contributing to Rubrel
 
-Merci de votre intérêt. Rubrel est en phase de conception : l'architecture et les spécifications évoluent encore, et le code n'est pas utilisable en l'état.
+Thank you for your interest. Rubrel is in its design phase: the architecture and specifications are still changing, and the code is not usable yet.
 
-## Avant d'écrire du code
+## Before writing code
 
-Ouvrez d'abord une issue pour décrire le problème ou la proposition. Une pull request sans issue préalable risque d'être refusée, faute d'accord sur la direction.
+Open an issue first to describe the problem or the proposal. A pull request without a prior issue is likely to be declined for lack of agreement on the direction.
 
 ## Pull requests
 
-- Les contributions externes demanderont la signature d'un accord de contribution (CLA). Il n'est pas encore en place : en attendant, ouvrez une issue plutôt qu'une pull request.
-- Chaque pull request référence une spécification (`F-xxx`) ou un ADR dans sa ligne `Spec :`, par exemple `Spec : F-012` ou `Spec : ADR-0004`.
-- `make check` doit passer en local avant l'ouverture de la pull request.
-- Une pull request traite un seul sujet.
+- External contributions will require signing a contributor license agreement (CLA). It is not in place yet: until then, open an issue rather than a pull request.
+- Every pull request references a specification (`F-xxx`) or an ADR on its `Spec:` line, for example `Spec: F-CONT-01` or `Spec: ADR-0004`.
+- `make check` must pass locally before the pull request is opened.
+- One pull request covers one topic.
 
-## Langues
+## Language
 
-- Commentaires de code : en anglais.
-- Documentation : en français.
+Everything in the repositories is written in English: documentation, code, comments, commit messages, pull requests.
 
-## Sécurité
+## Security
 
-Ne signalez pas de vulnérabilité dans une issue publique : suivez la [politique de sécurité](SECURITY.md).
+Do not report a vulnerability in a public issue: follow the [security policy](SECURITY.md).
 
-## Code de conduite
+## Code of conduct
 
-La participation au projet est soumise au [code de conduite](CODE_OF_CONDUCT.md).
+Taking part in the project is subject to the [code of conduct](CODE_OF_CONDUCT.md).
