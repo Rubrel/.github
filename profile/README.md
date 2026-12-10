@@ -2,25 +2,23 @@
 
 *An open-source CMS written in Go, designed for AI.*
 
-Rubrel est un CMS open source écrit en Go, pensé pour l'IA.
+- **Structured content**, validated by JSON Schema.
+- **API** to read and write content.
+- **Native MCP server**: AI agents reach content through the MCP protocol.
+- **Agents write drafts**: a person reviews and publishes.
+- **Admin interface** in React.
+- **Extensions** as Go modules, then WebAssembly plugins.
 
-- **Contenus structurés**, validés par JSON Schema.
-- **API** pour lire et écrire les contenus.
-- **Serveur MCP natif** : les agents IA accèdent aux contenus par le protocole MCP.
-- **Agents qui écrivent en brouillon** : une personne relit et publie.
-- **Interface d'administration** en React.
-- **Extensions** sous forme de modules Go, puis de plugins WebAssembly.
+MIT license. Backed by RuBee.
 
-Licence MIT. Projet porté par RuBee.
+## Project status
 
-## État du projet
+In design: not usable yet.
 
-En conception : pas encore utilisable.
+## Repositories
 
-## Dépôts
+- [Rubrel/rubrel](https://github.com/Rubrel/rubrel): the monorepo (Go core, React admin, documentation).
 
-- [Rubrel/rubrel](https://github.com/Rubrel/rubrel) : le monorepo (cœur en Go, administration React, documentation).
+## Contributing
 
-## Contribuer
-
-Voir le [guide de contribution](https://github.com/Rubrel/.github/blob/main/CONTRIBUTING.md) et la [politique de sécurité](https://github.com/Rubrel/.github/blob/main/SECURITY.md).
+See the [contributing guide](https://github.com/Rubrel/.github/blob/main/CONTRIBUTING.md) and the [security policy](https://github.com/Rubrel/.github/blob/main/SECURITY.md).
